@@ -1,0 +1,27 @@
+[project]
+name = "mergeward"
+version = "0.0.1"
+requires-python = ">=3.12"
+dependencies = [
+    "typer",
+    "rich",
+    "watchfiles",
+    "tree-sitter",
+    "tree-sitter-python",
+    "tree-sitter-typescript",
+    "aiohttp",
+    "psutil",
+]
+
+[project.scripts]
+mergeward = "mergeward.cli:app"
+
+[dependency-groups]
+dev = ["pytest"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["mergeward"]
