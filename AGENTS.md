@@ -67,3 +67,15 @@ Never merge into main, push main, or rewrite another branch yourself.
 
 If .mergeward/inbox.md exists in your worktree, read it first.
 It lists conflicts with other agents and what to do.
+
+Committing
+
+\- When your task's tests pass, commit your work on your own branch:
+
+  git add -A && git commit, with the message ending in "Agent: &lt;your tool name&gt;".
+
+\- For larger tasks, commit in small steps as each part passes.
+
+\- Never merge into main, never push, never rewrite history.
+
+\- Before you finish, run `git status` and make sure nothing is left uncommitted.
